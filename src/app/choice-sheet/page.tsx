@@ -273,7 +273,7 @@ export default function ChoiceSheetPage() {
 
   return (
     <>
-      <AppShell activeNav="portrait" userEmail={userEmail} />
+      <AppShell activeNav="choice-sheet" userEmail={userEmail} />
       <main className={styles.main}>
         <div className={styles.container}>
 

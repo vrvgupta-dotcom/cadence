@@ -16,7 +16,7 @@ export default function PortraitPage() {
 
   return (
     <>
-      <AppShell activeNav="portrait" />
+      <AppShell activeNav="portrait" userEmail="you@example.com" />
       <main className={styles.page}>
         <div className={styles.pageHead}>
           <div className={styles.crumb}>

@@ -1,7 +1,7 @@
 import Link from "next/link";
 import styles from "./AppShell.module.css";
 
-type NavItem = "portrait" | "sittings" | "account";
+type NavItem = "portrait" | "choice-sheet" | "emails";
 
 interface AppShellProps {
   activeNav?: NavItem;
@@ -25,16 +25,16 @@ export default function AppShell({
           Portrait
         </Link>
         <Link
-          href="/sittings"
-          className={activeNav === "sittings" ? styles.current : ""}
+          href="/choice-sheet"
+          className={activeNav === "choice-sheet" ? styles.current : ""}
         >
-          Sittings
+          Choice&nbsp;Sheet
         </Link>
         <Link
-          href="/account"
-          className={activeNav === "account" ? styles.current : ""}
+          href="/emails"
+          className={activeNav === "emails" ? styles.current : ""}
         >
-          Account
+          Emails
         </Link>
       </nav>
       <div className={styles.who}>{userEmail}</div>
