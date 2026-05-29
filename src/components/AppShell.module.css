@@ -1,0 +1,62 @@
+.shell {
+  border-bottom: 1px solid #d8d4c7;
+  padding: 22px 40px;
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-shrink: 0;
+}
+
+.mark {
+  font-family: var(--font-cormorant), Georgia, "Times New Roman", serif;
+  font-weight: 500;
+  font-size: 26px;
+  color: #243D16;
+  letter-spacing: 0.01em;
+  line-height: 1;
+  text-decoration: none;
+}
+
+.nav {
+  display: flex;
+  gap: 28px;
+  font-size: 11px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: #6b6b62;
+}
+
+.nav a {
+  color: inherit;
+  text-decoration: none;
+  transition: color 120ms ease;
+}
+
+.nav a:hover {
+  color: #243D16;
+}
+
+.nav a.current {
+  color: #243D16;
+}
+
+.who {
+  font-size: 11px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: #8a8a7d;
+}
+
+@media (max-width: 640px) {
+  .shell {
+    padding: 18px 24px;
+  }
+
+  .nav {
+    gap: 16px;
+  }
+
+  .who {
+    display: none;
+  }
+}
